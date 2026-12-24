@@ -212,7 +212,7 @@ export const RESEARCH_PROJECTS: ResearchProject[] = [
     number: 'Charter Project 1',
     title: 'Trustworthy Biometric Identification at Scale',
     proposedTitle:
-      'Trustworthy Biometric Identification at Scale: A Mathematical Framework for the Joint Behaviour of Privacy, Accuracy and Demographic Fairness in Large-Scale 1:N Identification.',
+      'Predicting Demographic Differentials in Differentially Private 1:N Face Identification at Scale',
     focus: [
       'Investigate the mathematical and computational relationships between biometric identification accuracy, privacy protection, demographic fairness and operational scalability.',
       'Explore how these competing requirements can be jointly modelled, measured and optimised.',
