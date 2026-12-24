@@ -6,8 +6,10 @@ export type PageId =
   | 'overview'
   | 'pillars'
   | 'projects'
+  | 'researchers'
   | 'governance'
-  | 'charter';
+  | 'charter'
+  | 'contact';
 
 interface NavbarProps {
   activePage: PageId;
@@ -18,8 +20,10 @@ const NAV_ITEMS: { id: PageId; label: string }[] = [
   { id: 'overview', label: 'Overview' },
   { id: 'pillars', label: 'Research Pillars' },
   { id: 'projects', label: 'Ongoing Research' },
-  { id: 'governance', label: 'Governance & Team' },
+  { id: 'researchers', label: 'Researchers' },
+  { id: 'governance', label: 'Governance' },
   { id: 'charter', label: 'Full Charter' },
+  { id: 'contact', label: 'Contact' },
 ];
 
 export function Navbar({ activePage, onNavigate }: NavbarProps) {

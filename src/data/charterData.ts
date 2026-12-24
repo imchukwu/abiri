@@ -37,6 +37,9 @@ export interface TeamMember {
   role: string;
   name: string;
   badge: string;
+  image: string;
+  bio: string;
+  researchFocus: string[];
   responsibilities: string[];
   note?: string;
 }
@@ -333,9 +336,17 @@ export const GEOGRAPHIC_PRIORITIES = [
 
 export const TEAM_MEMBERS: TeamMember[] = [
   {
-    role: 'Founder and Research Lead',
+    role: 'Lead Researcher',
     name: 'Ikechukwu Chukwu',
-    badge: 'Independent Researcher',
+    badge: 'Founder & Independent Researcher',
+    image: '/images/ikechukwu-chukwu.jpg',
+    bio: 'Founder and Lead Researcher at ABIRI, directing the initiative’s scientific agenda, mathematical and computational modelling, experimental biometric research, and international research collaborations.',
+    researchFocus: [
+      'Privacy-Preserving Biometrics & Differential Privacy',
+      'Large-Scale 1:N Biometric Identification',
+      'Demographic Fairness & Algorithmic Auditing',
+      'Digital Identity Infrastructure & Security',
+    ],
     responsibilities: [
       'Establishing research priorities',
       'Developing research proposals',
@@ -347,9 +358,17 @@ export const TEAM_MEMBERS: TeamMember[] = [
     ],
   },
   {
-    role: 'Young Researcher',
-    name: 'Nufi Olanna-Nana Chukwu',
+    role: 'Early-Career Researcher (ECR)',
+    name: 'Nufi Olanna Nana Chukwu',
     badge: 'Founding Research Team',
+    image: '/images/nufi-chukwu.jpg',
+    bio: 'Early-Career Researcher at ABIRI, developing foundational research competence across mathematics, programming, biometric technology studies, and machine learning experimentation.',
+    researchFocus: [
+      'Foundational Mathematics & Scientific Computing',
+      'Biometric Technology Studies',
+      'AI & Machine Learning Experiments',
+      "Children's Digital Identity & Rights",
+    ],
     responsibilities: [
       'Literature reviews',
       'Foundational mathematics and programming',
@@ -359,7 +378,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
       'Independent research questions',
       'Participation in appropriate research presentations',
     ],
-    note: 'The young researcher will be supported through structured mentorship, age-appropriate responsibilities and continued formal education.',
+    note: 'Supported through structured mentorship, age-appropriate responsibilities, and continued formal education.',
   },
 ];
 

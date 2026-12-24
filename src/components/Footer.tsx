@@ -57,8 +57,10 @@ export function Footer({ onNavigate }: FooterProps) {
                   ['overview', 'Overview & Mandate'],
                   ['pillars', 'Five Research Pillars'],
                   ['projects', 'Ongoing Research'],
-                  ['governance', 'Governance, Ethics & Team'],
+                  ['researchers', 'Researchers'],
+                  ['governance', 'Governance & Ethics'],
                   ['charter', 'Founding Charter (Full Text)'],
+                  ['contact', 'Contact (info@abiri.africa)'],
                 ] as [PageId, string][]
               ).map(([id, label]) => (
                 <button
